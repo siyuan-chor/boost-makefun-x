@@ -1,5 +1,9 @@
 # Boost make.fun's newest posts on X — entry
 
+![make.fun](https://make.fun/badge/boost-x-daily-20261216-2000.svg)
+![rank](https://make.fun/badge/boost-x-daily-20261216-2000/siyuan-chor/boost-makefun-x/rank.svg)
+![reward](https://make.fun/badge/boost-x-daily-20261216-2000/siyuan-chor/boost-makefun-x/reward.svg)
+
 Entry for the make.fun bounty
 [Boost make.fun's newest posts on X](https://make.fun/bounty/boost-x-daily-20261216-2000)
 ($100 over 50 places, deadline 2026-12-18 04:00 Asia/Shanghai).
