@@ -21,6 +21,11 @@ for (const p of posts) {
     throw new Error(`Not an X post URL: ${String(p)}`);
   }
   if (seen.has(p)) throw new Error(`Duplicate post: ${p}`);
+  // All posts must come from the one X account that made them.
+  const handle = p.split("/")[3];
+  if (seen.size > 0 && ![...seen].every((s) => s.split("/")[3] === handle)) {
+    throw new Error(`Posts must share one X account: ${p}`);
+  }
   seen.add(p);
 }
 mkdirSync(OUTPUT_DIR, { recursive: true });
