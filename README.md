@@ -18,7 +18,7 @@ post liked from the same account. `POSTS.json` lists the four post addresses:
 
 - https://x.com/SiyuanSay/status/2133513970887843855
 - https://x.com/SiyuanSay/status/2133514734830022730
-- https://x.com/SiyuanSay/status/2133514389248737354
+- https://x.com/SiyuanSay/status/2133521927822250290
 - https://x.com/SiyuanSay/status/2133514474317582846
 
 `main.ts` (Node 22, standard library only) validates `POSTS.json` and copies it to
